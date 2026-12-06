@@ -9,7 +9,7 @@ authors:
   - family-names: "M"
     given-names: "Abinivesh"
     affiliation: "Sri Krishna College of Engineering and Technology"
-version: 0.1.0
+version: 0.2.0
 date-released: 2026-12-06
 license: Apache-2.0
 repository-code: "https://github.com/abinivesh-m/edge6g"

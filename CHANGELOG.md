@@ -8,6 +8,12 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ### Added
 
+(nothing yet)
+
+## [0.2.0] - 2026-12-06
+
+### Added
+
 - Optional 3GPP CDL channel backend via NVIDIA Sionna
   (`--backend sionna --cdl A|B|C|D|E`). The adapter returns the same
   `(B, tx, rx, sym, sc, 2)` contract as the AR model, so every estimator and

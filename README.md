@@ -192,6 +192,9 @@ produces a different table, which is the point.
 Rows from other machines live in the [community leaderboard](docs/LEADERBOARD.md).
 If your GPU is not there, that is a one-command contribution.
 
+Discussion thread with the v0.2.0 numbers:
+[NVIDIA Developer Forums — Aerial Forum](https://forums.developer.nvidia.com/t/benchmarking-6g-neural-channel-estimators-on-consumer-gpus-rtx-3050-sm-86-3gpp-cdl-a-c-cuda-graphs-and-onnx-runtime/391293).
+
 ---
 
 ## Architecture
